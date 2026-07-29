@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node -v)",
+      "PowerShell(corepack --version 2>$null)",
+      "PowerShell(pnpm -v 2>$null)",
+      "PowerShell(corepack enable pnpm 2>$null)"
+    ]
+  }
+}
